@@ -6,7 +6,8 @@ https://www-03preprod.ibm.com/support/knowledgecenter/en/SSCSJL_4.2.x/guides/int
   - Once done, there should be two target namespaces: kabanero and acmeair
   ![Screen Shot 2020-07-27 at 4 20 37 PM](https://media.github.ibm.com/user/229600/files/7ea17080-d028-11ea-95c3-52c6005298a5)
 - Run `oc edit kabanero` and go through the following steps to enable the eventing pipeline
-  - Make sure the url and the sha256 value are the same as the values below:
+  - Make sure the url and the sha256 value match the values of the pipeline
+  - ex:
 ```
 stacks:
     pipelines:
